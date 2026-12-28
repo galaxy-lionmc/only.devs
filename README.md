@@ -15,7 +15,7 @@
 
 **only.devs** is a fast, offline-ready developer resource index built as one searchable catalog. Browse by section, switch views, search across names, descriptions, categories, domains and related links, and save bookmarks locally.
 
-**Website:** [https://only-devs.bot.cd](https://only-devs.bot.cd)
+**Website:** [https://only-devs.orbitzo.workers.dev](https://only-devs.orbitzo.workers.dev)
 
 ## What you'll find
 
