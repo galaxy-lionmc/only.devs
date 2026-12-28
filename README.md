@@ -9,11 +9,13 @@
   21,293 curated entries across 266 sections — free tiers, developer tools, and public APIs.
 </p>
 
-<p align="center">
-  <a href="https://only-devs.orbitzo.workers.dev"><strong>Open the live website</strong></a>
-</p>
-
 ---
+
+## About
+
+**only.devs** is a fast, offline-ready developer resource index built as one searchable catalog. Browse by section, switch views, search across names, descriptions, categories, domains and related links, and save bookmarks locally.
+
+**Website:** [https://only-devs.orbitzo.workers.dev](https://only-devs.orbitzo.workers.dev)
 
 ## What you'll find
 
@@ -30,7 +32,3 @@
 The source code is not available yet. It will be released publicly once this repository reaches **60,000 stars**.
 
 Star the repository to follow along and help unlock the release.
-
----
-
-Hosted on Cloudflare Workers.
